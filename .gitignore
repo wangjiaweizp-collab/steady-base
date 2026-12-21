@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.skill
+steady_base_data/
+*.egg-info/
+.DS_Store
+Thumbs.db
